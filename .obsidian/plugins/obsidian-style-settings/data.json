@@ -1,0 +1,22 @@
+{
+  "Appearance-light@@card-layout-open-light": true,
+  "Appearance-light@@theme-light-style-select": "theme-light-background-adapt",
+  "Appearance-light@@accent-light": "#CFA4AC",
+  "Appearance-light@@mod-left-split-background-select-light": "mod-left-split-background-secondary-light",
+  "Appearance-light@@background-underlying-select-light": "background-underlying-default-light",
+  "Editor@@table-header-background-light": "#f0e9e2",
+  "Editor@@codeblock-style-select": "codeblock-style-solarized-light",
+  "Components@@colorful-folder": true,
+  "Appearance-dark@@theme-dark-style-select": "theme-dark-background-darker",
+  "Appearance-dark@@accent-dark": "#c4a7e7",
+  "Appearance-dark@@accent-color-override-dark": true,
+  "Appearance-dark@@background-tertiary@@dark": "#26233a",
+  "Appearance-dark@@background-primary@@dark": "#1f1d2e",
+  "Appearance-dark@@background-secondary@@dark": "#191724",
+  "Appearance-dark@@text-normal@@dark": "#e0def4",
+  "Appearance-dark@@text-muted@@dark": "#908caa",
+  "Appearance-dark@@text-faint@@dark": "#6e6a86",
+  "Editor@@bold-color@@light": "#AA6A7F",
+  "Editor@@link-color@@light": "#8967C4",
+  "Editor@@link-color-hover@@light": "#D17B7B"
+}

@@ -1,0 +1,17 @@
+{
+  "version": "2.0",
+  "mapping": {
+    "项目与实验/大创/三维重建/vggt/vggt思路总结.md": "项目与实验_大创_三维重建_vggt_vggt思路总结.md.json",
+    "使用预训练 DINOv2 作为视觉编码器.md": "使用预训练_dinov2_作为视觉编码器.md.json",
+    "模板/课程笔记模板.md": "模板_课程笔记模板.md.json",
+    "项目与实验/大创/三维重建/vggt/知识链接/前馈 Transformer 神经网络.md": "项目与实验_大创_三维重建_vggt_知识链接_前馈_transformer_神经网络.md.json",
+    "00-配置说明.md": "00-配置说明.md.json",
+    "00-索引.md": "00-索引.md.json",
+    "复习与备考.md": "复习与备考.md.json",
+    "课程学习.md": "课程学习.md.json",
+    "每日笔记.md": "每日笔记.md.json",
+    "项目与实验.md": "项目与实验.md.json",
+    "项目与实验/大创/三维重建/vggt/知识链接/使用预训练 DINOv2 作为视觉编码器.md": "项目与实验_大创_三维重建_vggt_知识链接_使用预训练_dinov2_作为视觉编码器.md.json"
+  },
+  "lastUpdated": 1770984981002
+}
